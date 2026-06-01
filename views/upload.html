@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Upload - Hoc File</title>
+  <link rel="stylesheet" href="/css/upload.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <h1 class="brand">Hoc File</h1>
+      <nav>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/">Home</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container upload-page">
+    <section class="upload-card">
+      <h2>Upload tệp</h2>
+
+      <div id="drop" class="dropzone">
+        <p>Kéo & thả tệp vào đây hoặc nhấp để chọn</p>
+        <input id="fileInput" type="file" hidden />
+      </div>
+
+      <div class="actions">
+        <button id="btnUpload" class="primary">Upload</button>
+        <button id="btnClear">Xóa files</button>
+      </div>
+
+      <div id="preview" class="preview"></div>
+    </section>
+  </main>
+
+  <script src="/js/upload.js"></script>
+</body>
+</html>

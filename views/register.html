@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoc File - Đăng ký</title>
+
+    <link rel="stylesheet" href="/css/register.css">
+</head>
+
+<body>
+
+    <div class="background"></div>
+
+    <div class="register-container">
+
+        <div class="logo">
+            <span>H</span>oc
+        </div>
+
+        <h1>Tạo tài khoản</h1>
+
+        <p class="subtitle">
+            Bắt đầu lưu trữ file của bạn trên đám mây
+        </p>
+
+        <form id="registerForm">
+
+            <div class="input-group">
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Tên người dùng"
+                    required>
+            </div>
+
+            <div class="input-group">
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Email"
+                    required>
+            </div>
+
+            <div class="input-group">
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Mật khẩu"
+                    required>
+            </div>
+
+            <div class="input-group">
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    placeholder="Xác nhận mật khẩu"
+                    required>
+            </div>
+
+            <button type="submit" class="btn-register">
+                Đăng ký
+            </button>
+
+        </form>
+
+        <div class="footer-links">
+
+            <a href="/login">
+                Đã có tài khoản? Đăng nhập
+            </a>
+
+        </div>
+
+    </div>
+
+    <script src="/js/register.js"></script>
+
+</body>
+
+</html>

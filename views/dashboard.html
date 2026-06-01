@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dashboard - Hoc File</title>
+  <link rel="stylesheet" href="/css/dashboard.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <h1 class="brand">Hoc File</h1>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/upload" class="btn">Upload</a>
+        <a href="/login">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Quản lý tệp của bạn</h2>
+    </section>
+
+    <section class="controls">
+      <input id="search" placeholder="Tìm kiếm file..." />
+      <button id="refresh">Làm mới</button>
+    </section>
+
+    <section id="files" class="files-grid">
+      <!-- Danh sách file sẽ được render bởi JS -->
+    </section>
+
+    <section class="empty" id="emptyMsg" hidden>
+      <p>Chưa có tệp nào. Vui lòng chuyển sang trang <a href="/upload">Upload</a>.</p>
+    </section>
+  </main>
+
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>

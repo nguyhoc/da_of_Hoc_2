@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&display=swap&subset=latin-ext');
+
+*{box-sizing:border-box}
+body{margin:0;font-family:"Noto Sans","Segoe UI","Roboto","Helvetica Neue",Arial,sans-serif;background:#f6f8fb;color:#0f172a}
+.container{max-width:900px;margin:0 auto;padding:24px}
+.topbar{background:linear-gradient(90deg,#0f172a,#0b1224);color:#fff}
+.topbar .container{display:flex;align-items:center;justify-content:space-between}
+.upload-page{padding:32px 0}
+.upload-card{background:#fff;padding:20px;border-radius:12px;box-shadow:0 8px 30px rgba(15,23,42,.06)}
+.dropzone{border:2px dashed #e6eef8;padding:36px;text-align:center;border-radius:12px;background:#fbfdff;cursor:pointer}
+.dropzone p{margin:0;color:#0f172a}
+.actions{margin-top:12px;display:flex;gap:8px}
+.primary{background:#111827;color:#fff;padding:10px 14px;border-radius:8px;border:0}
+.preview{margin-top:16px;display:flex;flex-wrap:wrap;gap:12px}
+.preview .item{background:#fff;padding:14px;border-radius:10px;box-shadow:0 6px 12px rgba(2,6,23,.04);display:flex;align-items:center;gap:12px;flex:1 1 280px;min-width:280px}
+.preview .item .file-icon{width:60px;height:60px;display:flex;align-items:center;justify-content:center;background:#e2e8f0;border-radius:12px;font-size:24px;color:#0f172a;font-weight:700}
+.preview .item .meta{flex:1}
+.preview .item .filename{font-weight:700;color:#111827;margin-bottom:4px}
+.preview .item .filesize{font-size:12px;color:#64748b}
+.preview .item-actions{display:flex;gap:8px;flex-shrink:0}
+.preview .item-actions .btn{padding:8px 10px;border-radius:10px;border:0;cursor:pointer}
+.preview .item-actions .secondary{background:#eff6ff;color:#1d4ed8}
+.preview .item-actions .ghost{background:#f8fafc;color:#344054;border:1px solid #e2e8f0}
+.preview img{width:60px;height:60px;object-fit:cover;border-radius:12px}
